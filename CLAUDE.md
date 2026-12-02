@@ -30,5 +30,5 @@ photos/                    試驗照片
 - 配方比對總表「E4 系列配方」（含黏度紀錄、測試照片連結）：1RKPuKw5i3fCia0pWYvHuP3meXNL6gAJH9KaIAJyfwOM
 - 資料夾「SUS304 資料庫」：1jPRDF3X6tDC2FUGQZ57i0vs8xSs_VKd-
 - 問答紀錄 Doc：1lDl_jH17LwyZXXenEnTksNLaBtkQIwKP78p94usJErQ
-- 船主實測原始資料「樣品測試」試算表（子表 K-26樣品測試、K-26-2測試）：1XFr3iCQR1U38fHPqjA6jl6E8o00pTUR7ZpS0H2s8nS8（以此為準）。「K-26樣品測試」子表欄位（2026-12-02 調整，船主同意先知會後修改）：量測日期／樣品名稱／調配日期／配好後時間／黏稠度 mPa.s／備註／氣溫；每列都填日期。子表有不順處，先告知船主再改
+- 船主實測原始資料「樣品測試」試算表（子表 K-26樣品測試、K-26-2測試）：1XFr3iCQR1U38fHPqjA6jl6E8o00pTUR7ZpS0H2s8nS8（以此為準）。「K-26樣品測試」子表格式（2026-12-02 船主要求改順）：一個樣品一列，欄位＝樣品／調配日期／攪拌2小時／攪拌4小時／第3天／第8天／分離情形／備註，單位 mPa·s 寫在標題。子表有不順處，先告知船主再改
 - 配方試算表：1aq7-kwos2pnzhrFsrbtWccgZmXdPiuuafRxU_dqHhWI
