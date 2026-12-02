@@ -30,4 +30,5 @@ photos/                    試驗照片
 - 配方比對總表「E4 系列配方」（含黏度紀錄、測試照片連結）：1RKPuKw5i3fCia0pWYvHuP3meXNL6gAJH9KaIAJyfwOM
 - 資料夾「SUS304 資料庫」：1jPRDF3X6tDC2FUGQZ57i0vs8xSs_VKd-
 - 問答紀錄 Doc：1lDl_jH17LwyZXXenEnTksNLaBtkQIwKP78p94usJErQ
+- 船主實測原始資料「樣品測試」試算表（子表 K-26樣品測試、K-26-2測試）：1XFr3iCQR1U38fHPqjA6jl6E8o00pTUR7ZpS0H2s8nS8（以此為準）
 - 配方試算表：1aq7-kwos2pnzhrFsrbtWccgZmXdPiuuafRxU_dqHhWI
